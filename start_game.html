@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开始游戏 - 民俗恐怖传说</title>
+    <link rel="stylesheet" href="css/start.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <p>欢迎来到南堰村</p>
+        <button class="btn" onclick="startGame()">开始游戏</button>
+        <button class="btn" onclick="continueGame()">继续游戏</button>
+        <button class="btn" onclick="returnHome()">返回首页</button>
+    </div>
+
+    <!-- 音频播放器 -->
+    <audio id="bgMusic" loop>
+        <source src="music/music1.flac" type="audio/flac">
+        <source src="music/music2.mp3" type="audio/mp3">
+        您的浏览器不支持音频播放
+    </audio>
+    
+    <!-- 控制按钮 -->
+    <div style="position:fixed; bottom:40px; right:20px;">
+        <button onclick="toggleMusic()">🎵 音乐</button>
+        <button onclick="changeVolume(0.1)">🔊</button>
+        <button onclick="changeVolume(-0.1)">🔉</button>
+    </div>
+
+    <div class="music-note">♫ 背景音乐播放中...</div>
+
+    <script src="js/start.js"></script>
+
+</body>
+
+</html>
